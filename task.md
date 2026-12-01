@@ -23,3 +23,4 @@ Line 22: This is line number 22 in the task.md file
 Line 23: This is line number 23 in the task.md file
 Line 24: This is line number 24 in the task.md file
 Line 25: This is line number 25 in the task.md file
+Line 26: This is line number 26 in the task.md file
