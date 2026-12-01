@@ -7,3 +7,4 @@ Line 6: This is line number 6 in the task.md file
 Line 7: This is line number 7 in the task.md file
 Line 8: This is line number 8 in the task.md file
 Line 9: This is line number 9 in the task.md file
+Line 10: This is line number 10 in the task.md file
