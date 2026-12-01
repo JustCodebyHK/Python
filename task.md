@@ -97,3 +97,4 @@ Line 96: This is line number 96 in the task.md file
 Line 97: This is line number 97 in the task.md file
 Line 98: This is line number 98 in the task.md file
 Line 99: This is line number 99 in the task.md file
+Line 100: This is line number 100 in the task.md file
