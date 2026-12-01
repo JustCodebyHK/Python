@@ -301,3 +301,4 @@ Line 300: This is line number 300 in the task.md file
 Line 301: This is line number 301 in the task.md file
 Line 302: This is line number 302 in the task.md file
 Line 303: This is line number 303 in the task.md file
+Line 304: This is line number 304 in the task.md file
