@@ -1,2 +1,3 @@
 Line 1: This is line number 1 in the task.md file
 Line 2: This is line number 2 in the task.md file
+Line 3: This is line number 3 in the task.md file
