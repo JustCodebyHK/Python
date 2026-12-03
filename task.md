@@ -1001,3 +1001,4 @@ Line 1000: This is line number 1000 in the task.md file
 Line 1001: This is line number 1001 in the task.md file
 Line 1002: This is line number 1002 in the task.md file
 Line 1003: This is line number 1003 in the task.md file
+Line 1004: This is line number 1004 in the task.md file
