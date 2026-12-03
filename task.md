@@ -1977,3 +1977,4 @@ Line 1976: This is line number 1976 in the task.md file
 Line 1977: This is line number 1977 in the task.md file
 Line 1978: This is line number 1978 in the task.md file
 Line 1979: This is line number 1979 in the task.md file
+Line 1980: This is line number 1980 in the task.md file
