@@ -1237,3 +1237,4 @@ Line 1236: This is line number 1236 in the task.md file
 Line 1237: This is line number 1237 in the task.md file
 Line 1238: This is line number 1238 in the task.md file
 Line 1239: This is line number 1239 in the task.md file
+Line 1240: This is line number 1240 in the task.md file
