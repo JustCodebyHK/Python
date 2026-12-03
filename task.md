@@ -1024,3 +1024,4 @@ Line 1023: This is line number 1023 in the task.md file
 Line 1024: This is line number 1024 in the task.md file
 Line 1025: This is line number 1025 in the task.md file
 Line 1026: This is line number 1026 in the task.md file
+Line 1027: This is line number 1027 in the task.md file
