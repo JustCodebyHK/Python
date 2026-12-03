@@ -1983,3 +1983,4 @@ Line 1982: This is line number 1982 in the task.md file
 Line 1983: This is line number 1983 in the task.md file
 Line 1984: This is line number 1984 in the task.md file
 Line 1985: This is line number 1985 in the task.md file
+Line 1986: This is line number 1986 in the task.md file
