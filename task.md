@@ -1083,3 +1083,4 @@ Line 1082: This is line number 1082 in the task.md file
 Line 1083: This is line number 1083 in the task.md file
 Line 1084: This is line number 1084 in the task.md file
 Line 1085: This is line number 1085 in the task.md file
+Line 1086: This is line number 1086 in the task.md file
