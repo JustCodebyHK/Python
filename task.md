@@ -3003,3 +3003,4 @@ Line 3002: This is line number 3002 in the task.md file
 Line 3003: This is line number 3003 in the task.md file
 Line 3004: This is line number 3004 in the task.md file
 Line 3005: This is line number 3005 in the task.md file
+Line 3006: This is line number 3006 in the task.md file
