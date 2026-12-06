@@ -3000,3 +3000,4 @@ Line 2999: This is line number 2999 in the task.md file
 Line 3000: This is line number 3000 in the task.md file
 Line 3001: This is line number 3001 in the task.md file
 Line 3002: This is line number 3002 in the task.md file
+Line 3003: This is line number 3003 in the task.md file
