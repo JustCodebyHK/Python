@@ -3673,3 +3673,4 @@ Line 3672: This is line number 3672 in the task.md file
 Line 3673: This is line number 3673 in the task.md file
 Line 3674: This is line number 3674 in the task.md file
 Line 3675: This is line number 3675 in the task.md file
+Line 3676: This is line number 3676 in the task.md file
