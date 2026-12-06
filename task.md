@@ -2673,3 +2673,4 @@ Line 2672: This is line number 2672 in the task.md file
 Line 2673: This is line number 2673 in the task.md file
 Line 2674: This is line number 2674 in the task.md file
 Line 2675: This is line number 2675 in the task.md file
+Line 2676: This is line number 2676 in the task.md file
