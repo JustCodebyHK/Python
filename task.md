@@ -3284,3 +3284,4 @@ Line 3283: This is line number 3283 in the task.md file
 Line 3284: This is line number 3284 in the task.md file
 Line 3285: This is line number 3285 in the task.md file
 Line 3286: This is line number 3286 in the task.md file
+Line 3287: This is line number 3287 in the task.md file
