@@ -6025,3 +6025,4 @@ Line 6024: This is line number 6024 in the task.md file
 Line 6025: This is line number 6025 in the task.md file
 Line 6026: This is line number 6026 in the task.md file
 Line 6027: This is line number 6027 in the task.md file
+Line 6028: This is line number 6028 in the task.md file
