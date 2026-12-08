@@ -6003,3 +6003,4 @@ Line 6002: This is line number 6002 in the task.md file
 Line 6003: This is line number 6003 in the task.md file
 Line 6004: This is line number 6004 in the task.md file
 Line 6005: This is line number 6005 in the task.md file
+Line 6006: This is line number 6006 in the task.md file
